@@ -1,0 +1,22 @@
+{
+  "messages": [
+    {
+      "name": "sai",
+      "email": "example@gmail.com",
+      "type": "general",
+      "message": "hello",
+      "resolved": false,
+      "createdAt": "2025-11-24T22:16:36.792Z",
+      "id": 1
+    },
+    {
+      "name": "sai",
+      "email": "example@gmail.com",
+      "type": "technical",
+      "message": "bill not generated",
+      "resolved": false,
+      "createdAt": "2025-11-25T18:49:47.111Z",
+      "id": 2
+    }
+  ]
+}
